@@ -1,4 +1,9 @@
 /vendor/
+/output/
+/artifacts/
+__pycache__/
+*.py[cod]
+*.zip
 node_modules/
 npm-debug.log
 yarn-error.log

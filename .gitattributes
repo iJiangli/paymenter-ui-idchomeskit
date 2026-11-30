@@ -1,0 +1,8 @@
+* text=auto
+*.php text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+third_party/galaxy/originals/** -text
+third_party/galaxy/catalog-originals/** -text
+third_party/galaxy/LICENSE -text

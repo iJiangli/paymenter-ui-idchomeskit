@@ -1,0 +1,217 @@
+{
+  "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "report_sha256": "94a515fcf3c604bc32b7027ecad5fa699e506475f1c23f8c9c77c22645b2c346",
+  "status": "source verified; sandboxed candidates, not production components; browser verification not claimed",
+  "candidates": [
+    {
+      "id": "A01",
+      "author": "ArturCodeCraft",
+      "path": "Buttons/ArturCodeCraft_new-dog-56.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ArturCodeCraft_new-dog-56.html",
+      "source_sha256": "088e0b914d15e653da1116cdcbda4ddbf69771e357e68fca5b765e2e5f2d9dee"
+    },
+    {
+      "id": "A02",
+      "author": "rrr63",
+      "path": "Buttons/rrr63_empty-cow-96.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/rrr63_empty-cow-96.html",
+      "source_sha256": "a383f938bb31e5cf72e181fee8dda81c899a266472432b355f68645f7cf7e22b"
+    },
+    {
+      "id": "A03",
+      "author": "vinodjangid07",
+      "path": "Buttons/vinodjangid07_smart-emu-83.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_smart-emu-83.html",
+      "source_sha256": "5cef34078bda21ce93b00b42051cae8398a4fccf1a410cb976631b6ff8642099"
+    },
+    {
+      "id": "A04",
+      "author": "umairmanzoor1143",
+      "path": "Buttons/umairmanzoor1143_cuddly-jellyfish-95.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/umairmanzoor1143_cuddly-jellyfish-95.html",
+      "source_sha256": "ab2d7f22b72f0561ce04472890b59001cb164c4e2b092ef04ca6f9f174a0f557"
+    },
+    {
+      "id": "A05",
+      "author": "JkHuger",
+      "path": "Buttons/JkHuger_brown-lion-61.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JkHuger_brown-lion-61.html",
+      "source_sha256": "34f4a42a1aee579142764b54485dabb44cd5b73f8047a38d6e34b4cb09ad208c"
+    },
+    {
+      "id": "A06",
+      "author": "SanthoshSJ-Dev",
+      "path": "Inputs/SanthoshSJ-Dev_mean-wolverine-8.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/SanthoshSJ-Dev_mean-wolverine-8.html",
+      "source_sha256": "69f4e701c40a50e04640b703e64d06a646f32649f1ea0b102fdde83d3a42797e"
+    },
+    {
+      "id": "A07",
+      "author": "LightAndy1",
+      "path": "Inputs/LightAndy1_tidy-pig-67.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/LightAndy1_tidy-pig-67.html",
+      "source_sha256": "57029332a4c60abf084986013ca2446d139dee8ed2122bb7a0fa7f7f2279edf5"
+    },
+    {
+      "id": "A08",
+      "author": "shadowmurphy",
+      "path": "Inputs/shadowmurphy_hard-warthog-73.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/shadowmurphy_hard-warthog-73.html",
+      "source_sha256": "45583c7e729fa2c9594e477b0c81baa6a28984b1ed23b392b0c94fb933b0ee64"
+    },
+    {
+      "id": "A09",
+      "author": "nikk7007",
+      "path": "Toggle-switches/nikk7007_smooth-fox-6.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/nikk7007_smooth-fox-6.html",
+      "source_sha256": "358cd36e5bd2cd169d12f1c28c3839f4c7167fa49bc46f0ab96e7b9fc0ab0bb3"
+    },
+    {
+      "id": "A10",
+      "author": "elijahgummer",
+      "path": "Toggle-switches/elijahgummer_silly-starfish-49.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/elijahgummer_silly-starfish-49.html",
+      "source_sha256": "52fb635dfad2bd2b2c05091bceea06f6b06caa68309bb6bac4a0ace8d2887fa9"
+    },
+    {
+      "id": "A11",
+      "author": "AnthonyPreite",
+      "path": "Checkboxes/AnthonyPreite_nasty-zebra-57.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/AnthonyPreite_nasty-zebra-57.html",
+      "source_sha256": "4e83d73a5fef13048dcff69dd41c5f8af5869aadb9ce8968e9fad56a00275fad"
+    },
+    {
+      "id": "A12",
+      "author": "elijahgummer",
+      "path": "Radio-buttons/elijahgummer_soft-firefox-40.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Radio-buttons/elijahgummer_soft-firefox-40.html",
+      "source_sha256": "bf9574e3990f81f0039d94e3b1327d9c143374086e8df27cc36b8f0288bdf7a1"
+    },
+    {
+      "id": "A13",
+      "author": "SteveBloX",
+      "path": "Tooltips/SteveBloX_orange-fox-41.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/SteveBloX_orange-fox-41.html",
+      "source_sha256": "c867f1c07ad80618e6a4ae81aba566f5cfefcc522e8f2e9d64c02ddf72feb067"
+    },
+    {
+      "id": "A14",
+      "author": "vk-uiux",
+      "path": "loaders/vk-uiux_neat-goat-26.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/vk-uiux_neat-goat-26.html",
+      "source_sha256": "21ae206ce7276b72fe897eb627ad775c534900b2c1c54adc45a14b0e55f47202"
+    },
+    {
+      "id": "A15",
+      "author": "SteveBloX",
+      "path": "loaders/SteveBloX_wise-moose-53.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/SteveBloX_wise-moose-53.html",
+      "source_sha256": "06fdac6b402686cea0323d502c6ccf5b94d710413c09b69602bcb042bf679244"
+    },
+    {
+      "id": "A16",
+      "author": "mrhyddenn",
+      "path": "loaders/mrhyddenn_massive-newt-28.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/mrhyddenn_massive-newt-28.html",
+      "source_sha256": "184118d38a0c83cd30a9730ab5c2bc18938bd7a53643c5e0fa8032484b3376c5"
+    },
+    {
+      "id": "A17",
+      "author": "doniaskima",
+      "path": "loaders/doniaskima_jolly-fireant-35.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/doniaskima_jolly-fireant-35.html",
+      "source_sha256": "011f672a536af2c045496516391ee1d306447088686008885b64a0780839ad15"
+    },
+    {
+      "id": "A18",
+      "author": "SouravBandyopadhyay",
+      "path": "Patterns/SouravBandyopadhyay_dangerous-walrus-7.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/SouravBandyopadhyay_dangerous-walrus-7.html",
+      "source_sha256": "8e74e3caafafe7dce5e3016ab15fd9e2233f71fa2724a4a381736884f96d6a14"
+    },
+    {
+      "id": "A19",
+      "author": "ArturCodeCraft",
+      "path": "Buttons/ArturCodeCraft_helpless-baboon-96.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ArturCodeCraft_helpless-baboon-96.html",
+      "source_sha256": "bee65bdd2ef9ec072cedc0332d495fa962368afe65baf1ee512d10a2e4b33666"
+    },
+    {
+      "id": "A20",
+      "author": "theleaderofenemy",
+      "path": "Tooltips/theleaderofenemy_rotten-liger-72.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/theleaderofenemy_rotten-liger-72.html",
+      "source_sha256": "57c96cb62553210e45f40b3cd905af606b6578e427a8eeca82c106603f35a095"
+    },
+    {
+      "id": "B01",
+      "author": "mi-series",
+      "path": "Cards/mi-series_splendid-eagle-61.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/mi-series_splendid-eagle-61.html",
+      "source_sha256": "6ddb27079662992872c4347e91985a889aff0622ec1b0681557fa84d05ff956f"
+    },
+    {
+      "id": "B02",
+      "author": "mrhyddenn",
+      "path": "Cards/mrhyddenn_massive-earwig-94.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/mrhyddenn_massive-earwig-94.html",
+      "source_sha256": "820dce92a761a71575e2d44251671106bc37a98f85eb0e76b2820360aa2015c5"
+    },
+    {
+      "id": "B03",
+      "author": "shahbaz4783",
+      "path": "Cards/shahbaz4783_mean-cheetah-86.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/shahbaz4783_mean-cheetah-86.html",
+      "source_sha256": "3439978ae0ed1710f55542edf1a2da99632e2ad0756e087c9a54a90a415b7781"
+    },
+    {
+      "id": "B04",
+      "author": "alexruix",
+      "path": "Cards/alexruix_moody-goose-93.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/alexruix_moody-goose-93.html",
+      "source_sha256": "1f780b99076132b662f2a3f933908082da8e6fa9eaabe0ffcec75b7012af1de0"
+    },
+    {
+      "id": "B05",
+      "author": "IWhat1",
+      "path": "Cards/IWhat1_old-ladybug-79.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/IWhat1_old-ladybug-79.html",
+      "source_sha256": "2e60d923599f0643242760cac961e360e2e5c548213821c8549b0144468679ec"
+    },
+    {
+      "id": "B06",
+      "author": "ClawHack1",
+      "path": "Cards/ClawHack1_loud-cat-92.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/ClawHack1_loud-cat-92.html",
+      "source_sha256": "124bc803afda591aa3ad1be7ed79cf56168dc92afa51bb728c3091d63c3d83b9"
+    },
+    {
+      "id": "B07",
+      "author": "HoseinParvaresh",
+      "path": "Forms/HoseinParvaresh_selfish-newt-61.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/HoseinParvaresh_selfish-newt-61.html",
+      "source_sha256": "15e54ae96d8cfd875cd1f408b6f57b067fd4d338fb4eafa142168a4700e094e6"
+    },
+    {
+      "id": "B08",
+      "author": "Javierrocadev",
+      "path": "Cards/Javierrocadev_pretty-wasp-36.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Javierrocadev_pretty-wasp-36.html",
+      "source_sha256": "e41199577d27be8fa55efd47bcd630adcb2e28a13206d9c810dc92651c04de20"
+    },
+    {
+      "id": "B09",
+      "author": "adamgiebl",
+      "path": "loaders/adamgiebl_thin-lionfish-5.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/adamgiebl_thin-lionfish-5.html",
+      "source_sha256": "fb4cca2ead1a73c813e2dc615529c881ddc0143b6d33a26512498b7dd03f1a66"
+    },
+    {
+      "id": "B10",
+      "author": "SteveBloX",
+      "path": "Cards/SteveBloX_dangerous-warthog-85.html",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/SteveBloX_dangerous-warthog-85.html",
+      "source_sha256": "48a1c2e2cd51a9ab38c09c0d06cc85d19e9156b64480ebb2d9f44dd3533fed3e"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "repository": "https://github.com/uiverse-io/galaxy",
+  "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "components": [
+    {
+      "id": "press-button",
+      "author": "cssbuttons-io",
+      "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_evil-monkey-41.html",
+      "source_file": "third_party/galaxy/originals/Buttons__cssbuttons-io_evil-monkey-41.html.txt",
+      "source_sha256": "6c4f58fb5e289aa88387f0f4f578b4647ed03945d718ca16f061a15c7adb9d96",
+      "license": "MIT",
+      "adaptation": "Namespaced CSS, Blade slots and attributes, responsive dimensions, keyboard focus/disabled states and reduced-motion support. No business handlers or external dependencies."
+    },
+    {
+      "id": "aurora-card",
+      "author": "adamgiebl",
+      "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/adamgiebl_blue-mole-92.html",
+      "source_file": "third_party/galaxy/originals/Cards__adamgiebl_blue-mole-92.html.txt",
+      "source_sha256": "09f3860496fe40cc9339e47c06dd7c15e90df2839e13706a573a6d2387f424e7",
+      "license": "MIT",
+      "adaptation": "Namespaced CSS, Blade slots and attributes, responsive dimensions, keyboard focus/disabled states and reduced-motion support. No business handlers or external dependencies."
+    },
+    {
+      "id": "rainbow-card",
+      "author": "alexruix",
+      "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/alexruix_cold-cat-38.html",
+      "source_file": "third_party/galaxy/originals/Cards__alexruix_cold-cat-38.html.txt",
+      "source_sha256": "9412942ddbb46cd1c03188b215bace0870c89b7e1c0ff0c81d204c64d6d5a751",
+      "license": "MIT",
+      "adaptation": "Namespaced CSS, Blade slots and attributes, responsive dimensions, keyboard focus/disabled states and reduced-motion support. No business handlers or external dependencies."
+    },
+    {
+      "id": "pulse-loader",
+      "author": "adamgiebl",
+      "upstream_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+      "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/adamgiebl_thin-lionfish-5.html",
+      "source_file": "third_party/galaxy/originals/loaders__adamgiebl_thin-lionfish-5.html.txt",
+      "source_sha256": "fb4cca2ead1a73c813e2dc615529c881ddc0143b6d33a26512498b7dd03f1a66",
+      "license": "MIT",
+      "adaptation": "Namespaced CSS, Blade slots and attributes, responsive dimensions, keyboard focus/disabled states and reduced-motion support. No business handlers or external dependencies."
+    }
+  ]
+}
